@@ -12,4 +12,4 @@ This folder contains the SQLite database (`StudentManagement.db`), executed SQL 
 6. **Extension:** Queried the highest GPA using `SELECT Name, Department, MAX(GPA)`.
 
 ## Screenshot
-![Lab 10 SQL Execution](screenshot.png)
+![Lab 10 SQL Execution](screenshot_v2.png)
