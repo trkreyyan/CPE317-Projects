@@ -84,9 +84,11 @@ namespace StudentAffairsWorkstation
         {
             studentList = new BindingList<Student>
             {
-                new Student { Name = "Ayse Yilmaz", Department = "CENG", Email = "ayse.yilmaz@ogrenci.karabuk.edu.tr", Level = 3, GPA = 3.42, EnrolledDate = new DateTime(2024, 9, 15) },
-                new Student { Name = "Can Demir", Department = "CENG", Email = "can.demir@ogrenci.karabuk.edu.tr", Level = 2, GPA = 2.87, EnrolledDate = new DateTime(2025, 9, 12) },
-                new Student { Name = "Zeynep Kaya", Department = "EENG", Email = "zeynep.kaya@ogrenci.karabuk.edu.tr", Level = 4, GPA = 3.65, EnrolledDate = new DateTime(2023, 9, 18) }
+                new Student { Name = "Mert Yildiz", Department = "EENG", Email = "mert.yildiz@ogrenci.karabuk.edu.tr", Level = 3, GPA = 2.95, EnrolledDate = new DateTime(2024, 9, 19) },
+                new Student { Name = "Elif Ozturk", Department = "CENG", Email = "elif.ozturk@ogrenci.karabuk.edu.tr", Level = 2, GPA = 3.74, EnrolledDate = new DateTime(2025, 9, 15) },
+                new Student { Name = "Kaan Karaca", Department = "MENG", Email = "kaan.karaca@ogrenci.karabuk.edu.tr", Level = 4, GPA = 3.10, EnrolledDate = new DateTime(2023, 9, 12) },
+                new Student { Name = "Nisa Polat", Department = "IENG", Email = "nisa.polat@ogrenci.karabuk.edu.tr", Level = 1, GPA = 3.52, EnrolledDate = new DateTime(2026, 9, 14) },
+                new Student { Name = "Omer Faruk", Department = "CENG", Email = "omer.faruk@ogrenci.karabuk.edu.tr", Level = 3, GPA = 2.48, EnrolledDate = new DateTime(2024, 9, 18) }
             };
         }
 
